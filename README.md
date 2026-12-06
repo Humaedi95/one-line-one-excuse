@@ -1,8 +1,8 @@
 # One Line, One Excuse
 
-![make.fun](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)
-![entries](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/entries.svg)
-![prize](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/prize.svg)
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/Humaedi95/one-line-one-excuse/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/Humaedi95/one-line-one-excuse/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
 A tiny entry for the make.fun bounty "One Line, One Excuse": one funny
 sentence, at most 200 characters, explaining why a game studio is delaying
